@@ -15,9 +15,9 @@
 <body>
   <nav>
     <ul>
-      <li><a href="about_me.html">About Me</a></li>
-      <li><a href="music.html">Music</a></li>
-      <li><a href="credits.html">Credits</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#about-me">About Me</a></li>
+      <li><a href="#credits">Credits</a></li>
     </ul>
   </nav>
 
@@ -31,9 +31,12 @@
 
 
     <!-- GALLERY -->
-    <article>
+    <!-- <article> -->
+    <div id="music" class="music">
+      <article>
+        <h1>Music</h1>
+      </article>
       <div class="discography">
-
         <div class="gallery">
           <a href="https://open.spotify.com/album/5XG84Dr7EIssMMXfncMiy9?si=mvLWj03sT3qOVJCG9n5knA" target="_blank">
             <img src="I_Want_It_Artwork.png" alt="I Want It" width="200" height="200">
@@ -63,14 +66,15 @@
           </a>
         </div>
       </div>
-      <br>
+    </div>
+    <br>
 
 
 
-      <!-- <div class="clearfix"></div> -->
-    </article>
+    <!-- <div class="clearfix"></div> -->
+    <!-- </article> -->
 
-    <div class="text-box" style="grid-area: about-me;">
+    <div id="about-me" class="text-box" style="grid-area: about-me;">
 
       <article>
         <h1>About Me</h1>
@@ -83,7 +87,7 @@
       </article>
     </div>
 
-    <div class="text-box" style="grid-area: credits;">
+    <div id="credits" class="text-box" style="grid-area: credits;">
 
       <article>
         <h1>Credits</h1>
