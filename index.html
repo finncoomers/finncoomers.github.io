@@ -3,116 +3,99 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- HEADER -->
-    <head>
-        <title>Foomers - Music Producer</Title>
-        <link rel="icon" type="image/x-icon" href="img_1.png">
-    </head>
-<style>
-    .textbox {
-        width: 300px;
-        height: 120px;
-        border: 0px;
-        padding: 10px;
-        font-size: 16px;
-        text-align: center;
-        margin:auto;
-    }
-    div.gallery {
-      align-items: center;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-}
 
-div.gallery-item {
-  margin: 5px;
-  border: 1px solid #636363;
-  width: 180px;
-}
+<head>
+  <title>Foomers - Music Producer</Title>
+  <link rel="icon" type="image/x-icon" href="img_1.png">
 
-div.gallery-item:hover {
-  border: 1px solid #fff8f8;
-}
 
-div.gallery-item img {
-  width: 100%;
-  height: auto;
-}
+</head>
+<link rel="stylesheet" href="style.css">
 
-div.gallery-item div.desc {
-  padding: 15px;
-  text-align: center;
-  color: rgb(194, 162, 0);
-    font-size: 15px;
-}
-    body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-image: url("website_background.jpg");
-    background-position: 0 0;
-    background-size: auto;
-    background-attachment: scroll;
-    border-bottom: 1px #000;}
-    h1   {color: rgb(194, 162, 0);
-        font-size: 35px;
-        text-shadow: 2px 2px black;}
-      
-    h2   {color: rgb(194, 162, 0);
-      font-size: 20px;
-    text-shadow: 2px 2px black}
-    h3   {color: rgb(194, 162, 0);
-      font-size: 20px;
-    text-shadow: 2px 2px black}
-    p    {color: rgb(194, 162, 0);
-      font-size: 15px;}
-</style>
 <body>
-<div class="textbox">
-    <h1>Foomers<br> <small>Music Producer</small></h1>
-</div>
-<!-- GALLERY -->
-<div class="gallery">
+  <nav>
+    <ul>
+      <li><a href="about_me.html">About Me</a></li>
+      <li><a href="music.html">Music</a></li>
+      <li><a href="credits.html">Credits</a></li>
+    </ul>
+  </nav>
 
-  <div class="gallery-item">
-    <a target="_blank">
-    <img src="I_Want_It_Artwork.png" alt="I Want It" width="600" height="400">
-    </a>
-  <div class="desc">I Want It (Producer)</div>
-</div>
+  <div class="container">
+    <header>
+      <h1>FOOMERS</h1>
+      <h2>Music Producer</h2>
+    </header>
 
-<div class="gallery-item">
-  <a target="_blank">
-    <img src="Haunt_You_Artwork.png" alt="Haunt You" width="600" height="400">
-  </a>
-<div class="desc">Haunt You (Producer)</div>
-</div>
 
-<div class="gallery-item">
-  <a target="_blank">
-    <img src="Eerste_Artwork.png" alt="Eerste" width="600" height="400">
-  </a>
-<div class="desc">Eerste (Producer)</div>
-</div>
-</div>
-  
-    
-    <br>
-   <!-- <div class="textbox">
-    <audio controls>
-     <source src="I_want_it.wav" type="audio/wav">
-    Your browser does not support the audio element.
-    </audio>
-    </div> -->
-</div>
-<div style="text-align: center;">
-<h3>About Me</h3>
-<p>Hello! I'm <span style="color: rgb(185, 0, 0);">Foomers</span>, a music producer based in London. I make dance-pop, house, hyperpop and everything in between. 
-    I've produced for as a part of electronic dance act Junonuno under the pseudonym DJ Juno.
-I work out of my own studio in North London as well as at The Roundhouse as one of their in-house studio engineers.
-This gives me access to great facilities and spaces to record and produce music with artists.
-</p>
-</div>
-<div style="text-align: center;">
-    <h3><a href="mailto:foomersmusic@gmail.com">Contact</a></h3>
-</div>
+
+
+    <!-- GALLERY -->
+    <article>
+      <div class="discography">
+
+        <div class="gallery">
+          <a href="https://open.spotify.com/album/5XG84Dr7EIssMMXfncMiy9?si=mvLWj03sT3qOVJCG9n5knA" target="_blank">
+            <img src="I_Want_It_Artwork.png" alt="I Want It" width="200" height="200">
+            <div class="overlay">
+              <div class="gallery-text">I Want It (Producer)</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery">
+          <a href="https://open.spotify.com/album/0leJCCFal3SFrO2aeYsfWS?si=UzuLqU8bQQamS58e8iEh7g" target="_blank">
+
+            <img src="Haunt_You_Artwork.png" alt="Haunt You" width="200" height="200">
+            <div class="overlay">
+              <div class="gallery-text">Haunt You (Producer)</div>
+            </div>
+          </a>
+
+        </div>
+
+        <div class="gallery">
+          <a href="https://open.spotify.com/album/4Y7f8heYqEB9MhMnh1A4Ce?si=am6W_S3AR06LsA45dVx-sw" target="_blank">
+            <img src="Eerste_Artwork.png" alt="Eerste" width="200" height="200">
+            <div class="overlay">
+              <div class="gallery-text">Eerste (Producer)</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <br>
+
+
+
+      <!-- <div class="clearfix"></div> -->
+    </article>
+
+    <div class="text-box" style="grid-area: about-me;">
+
+      <article>
+        <h1>About Me</h1>
+        <p>Hello! I'm <span style="color: rgb(0, 28, 171);">FOOMERS</span>, a music producer based in London. I make
+          dance-pop, house, hyperpop and everything in between.
+          I've produced as a part of the electronic dance act Junonuno under the pseudonym DJ Juno.
+          I work out of my own studio in North London as well as at The Roundhouse as one of their in-house studio
+          engineers, giving me access to great facilities and spaces to record and produce music with artists.
+        </p>
+      </article>
+    </div>
+
+    <div class="text-box" style="grid-area: credits;">
+
+      <article>
+        <h1>Credits</h1>
+        <p>Jools Holland.
+        </p>
+      </article>
+    </div>
+
+    <footer>
+      <h3><a href="mailto:foomersmusic@gmail.com">Contact</a></h3>
+    </footer>
+  </div>
 </body>
+
 </html>

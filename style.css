@@ -1,0 +1,227 @@
+/* main text style */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("website_background.jpg");
+  background-position: 0 0;
+  background-size: cover;
+  background-attachment: scroll;
+  border-bottom: 1px #000;
+}
+
+.container {
+  display: grid;
+  grid-template-areas: 
+    "header"
+    "discography"
+    "about-me"
+    "credits"
+    "footer";
+  background-color: #2196F3;
+  padding: 10px;
+  /* grid-template-columns: 1fr 4fr; */
+}
+
+/* header */
+.container header {
+  grid-area: header;
+  border: 0px solid #000;
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(87, 87, 87);
+}
+
+.container header h1 {
+  font-size: 2.5rem;
+  color: rgb(194, 162, 0);
+  text-shadow: 2px 2px black;
+}
+
+.container header h2 {
+  font-size: 2rem;
+  color: rgb(194, 162, 0);
+  text-shadow: 2px 2px black;
+}
+
+/* Style the content */
+article {
+  grid-area: discography;
+  /* padding: 15px; */
+}
+
+article h1 {
+  font-size: 2rem;
+  color: rgb(194, 162, 0);
+  text-shadow: 2px 2px black
+}
+
+article p {
+  font-size: 1.25rem;
+  color: rgb(194, 162, 0);
+}
+
+/* Style the footer */
+footer {
+  grid-area: footer;
+  padding: 10px;
+  text-align: center;
+  color: rgb(47, 70, 14);
+  background-color: rgb(87, 87, 87);
+}
+
+/* navigation menu */
+
+/* a:link, a:visited {
+  color: rgb(194, 162, 0);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a:link:active, a:visited:active {
+  color: rgb(194, 162, 0);
+} */
+
+nav {
+  padding: 1px;
+  text-align: left;
+  font-size: 1.25rem;
+  line-height: 1.5rem;
+  color: rgb(0, 0, 0);
+  /* text-shadow: 2px 2px black; */
+  cursor: pointer;
+}
+
+/* Style list inside nav menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 130px;
+  position: fixed;
+  height: auto;
+  overflow: auto;
+  background-color: rgb(93, 22, 22);
+    z-index: 100;
+}
+
+nav li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+nav li a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+nav li a:hover:not(.active) {
+  background-color: #555555;
+  color: white;
+}
+
+/* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .container {
+    grid-template-areas:
+      "header"
+    "discography"
+    "about-me"
+    "credits"
+    "footer";
+  }
+}
+
+/* Discography Gallery */
+
+.discography {
+  padding: 0 6px;
+  align-content: center;
+  float: left;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(142, 24, 97);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  position:relative;
+
+}
+
+@media only screen and (max-width: 700px) {
+  .discography {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .discography {
+    width: 100%;
+  }
+}
+
+/* Discography Gallery Items */
+
+div.gallery {
+  margin: 5px;
+  width: 200px;
+  height: 200px;
+  display: block;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #00000074;
+}
+
+div.gallery:hover .overlay {
+  opacity: 1;
+}
+
+.gallery-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+   color: rgb(194, 162, 0);
+  font-size: 30px;
+  text-shadow: 1px 1px black;
+}
+
+/* Textbox */
+
+.text-box {
+  padding: 0 6px;
+  float: left;
+  width: 100%;
+  background-color: rgb(8, 109, 26);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  position:relative;
+  text-align: center;
+}
+/* .clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+   
+} */
