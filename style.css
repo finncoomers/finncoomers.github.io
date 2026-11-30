@@ -1,12 +1,18 @@
 /* main text style */
 
+:root{
+  --main-color: rgb(255, 0, 0);
+  --accent-1: rgb(228, 159, 255);
+  --accent-2: rgb(194, 162, 0);
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background-image: url("website_background.jpg");
+  background-image: url("img_1.png");
   background-position: 0 0;
   background-size: cover;
   background-attachment: scroll;
@@ -39,13 +45,13 @@ body {
 
 .container header h1 {
   font-size: 2.5rem;
-  color: rgb(194, 162, 0);
+  color: var(--main-color);
   text-shadow: 2px 2px black;
 }
 
 .container header h2 {
   font-size: 2rem;
-  color: rgb(194, 162, 0);
+  color: var(--main-color);
   text-shadow: 2px 2px black;
 }
 
@@ -57,13 +63,19 @@ body {
 
 article h1 {
   font-size: 2rem;
-  color: rgb(194, 162, 0);
+  color: var(--main-color);
   text-shadow: 2px 2px black
 }
 
 article p {
   font-size: 1.25rem;
-  color: rgb(194, 162, 0);
+  color: var(--accent-1);
+}
+
+article ul {
+  font-size: 1.25rem;
+  color: var(--accent-1);
+  list-style-type: square;
 }
 
 /* Style the footer */
@@ -72,7 +84,11 @@ footer {
   padding: 10px;
   text-align: center;
   color: rgb(47, 70, 14);
-  /* background-color: rgb(87, 87, 87); */
+}
+
+footer a{
+  color: var(--accent-2);
+  text-decoration: none;
 }
 
 /* navigation menu */
@@ -143,7 +159,13 @@ nav li a:hover:not(.active) {
 
 .music{
     grid-area: discography;
+    /* background-color: rgb(255, 230, 246);    */
 }
+
+.music h1{
+  padding: 0 6px;
+}
+
 .discography {
   /* padding: 0 0px; */
   align-content: left;
@@ -207,7 +229,7 @@ div.gallery:hover .overlay {
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   text-align: center;
-  color: rgb(194, 162, 0);
+  color: var(--accent-1);
   font-size: 30px;
   text-shadow: 1px 1px black;
 }
@@ -224,6 +246,11 @@ div.gallery:hover .overlay {
   flex-wrap: wrap;
   position: relative;
   text-align: justify;
+}
+
+.text-box a {
+  color:var(--accent-1);
+  text-decoration: none;
 }
 
 /* .clearfix:after {
