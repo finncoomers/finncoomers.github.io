@@ -1,17 +1,45 @@
 /* main text style */
 
-:root{
+/* Everything follows the root */
+:root {
   --main-color: rgb(255, 0, 0);
   --accent-1: rgb(228, 159, 255);
-  --accent-2: rgb(194, 162, 0);
+  --accent-2: rgb(255, 255, 255);
 }
 
+/* Put everything in a box */
 * {
   box-sizing: border-box;
 }
 
+/* Define Custom Font Declarations */
+@font-face {
+  font-family: minecraftFont;
+  src: url(fonts/MinecraftRegular-Bmg3.otf);
+  font-weight: normal;
+}
+/* Bold */
+@font-face {
+  font-family: minecraftFont;
+  src: url(fonts/MinecraftBold-nMK1.otf);
+  font-weight: bold;
+}
+/* Italic */
+@font-face {
+  font-family: minecraftFont;
+  src: url(fonts/MinecraftItalic-R8Mo.otf);
+  font-style: italic;
+}
+/* Bold + Italic */
+@font-face {
+  font-family: minecraftFont;
+  src: url(fonts/MinecraftBoldItalic-1y1e.otf);
+  font-style: italic;
+  font-weight: bold;
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: minecraftFont, Helvetica, sans-serif;
   background-image: url("img_1.png");
   background-position: 0 0;
   background-size: cover;
@@ -31,6 +59,8 @@ body {
   padding: 10px;
   margin-left: 10%;
   margin-right: 10%;
+    /* font-style: italic;
+    font-weight: bold; */
   /* grid-template-columns: 1fr 4fr; */
 }
 
@@ -40,6 +70,7 @@ body {
   border: 0px solid #000;
   padding: 10px;
   text-align: center;
+
   /* background-color: rgb(87, 87, 87); */
 }
 
@@ -58,19 +89,27 @@ body {
 /* Style the content */
 /* article {
   grid-area: discography;
-  /* padding: 15px; } */
+  padding: 15px; 
+} */
 
+/* Style the headings */
 
 article h1 {
   font-size: 2rem;
   color: var(--main-color);
-  text-shadow: 2px 2px black
+  text-shadow: 2px 2px black;
+  /* font-weight: normal; */
 }
+
+/* Style the paragraphs */
 
 article p {
   font-size: 1.25rem;
   color: var(--accent-1);
+
 }
+
+/* Style the lists*/
 
 article ul {
   font-size: 1.25rem;
@@ -86,22 +125,12 @@ footer {
   color: rgb(47, 70, 14);
 }
 
-footer a{
+footer a {
   color: var(--accent-2);
   text-decoration: none;
 }
 
 /* navigation menu */
-
-/* a:link, a:visited {
-  color: rgb(194, 162, 0);
-  text-decoration: none;
-  cursor: pointer;
-}
-
-a:link:active, a:visited:active {
-  color: rgb(194, 162, 0);
-} */
 
 nav {
   padding: 1px;
@@ -114,6 +143,7 @@ nav {
 }
 
 /* Style list inside nav menu */
+
 nav ul {
   list-style-type: none;
   padding: 0;
@@ -126,6 +156,7 @@ nav ul {
   z-index: 100;
 }
 
+/* Style nav menu list */
 nav li a {
   display: block;
   color: rgb(255, 251, 251);
@@ -157,12 +188,12 @@ nav li a:hover:not(.active) {
 
 /* Discography Gallery */
 
-.music{
-    grid-area: discography;
-    /* background-color: rgb(255, 230, 246);    */
+.music {
+  grid-area: discography;
+  /* background-color: rgb(255, 230, 246);    */
 }
 
-.music h1{
+.music h1 {
   padding: 0 6px;
 }
 
@@ -177,7 +208,6 @@ nav li a:hover:not(.active) {
   flex-direction: row;
   flex-wrap: wrap;
   position: relative;
-
 
 }
 
@@ -197,7 +227,9 @@ nav li a:hover:not(.active) {
 /* Discography Gallery Items */
 
 div.gallery {
-  margin: 5px;
+  margin: 1%;
+  /* margin-bottom: 10%; */
+  /* padding-right: 10px; */
   width: 200px;
   height: 200px;
   display: block;
@@ -229,18 +261,26 @@ div.gallery:hover .overlay {
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   text-align: center;
+  /* text-transform: ; */
   color: var(--accent-1);
   font-size: 30px;
   text-shadow: 1px 1px black;
 }
 
-/* Textbox */
+/* Change size of images in gallery*/
+div.gallery a img {
+  width: 200px;
+  height: 200px;
+}
+
+/* Text Box */
 
 .text-box {
   padding: 0 6px;
   float: left;
   width: 100%;
   /* background-color: rgb(8, 109, 26); */
+  transform: translate(0, 30%);
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -249,7 +289,7 @@ div.gallery:hover .overlay {
 }
 
 .text-box a {
-  color:var(--accent-1);
+  color: var(--accent-1);
   text-decoration: none;
 }
 
