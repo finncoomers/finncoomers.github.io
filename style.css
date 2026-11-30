@@ -51,7 +51,7 @@ body {
   display: grid;
   grid-template-areas:
     "header"
-    "discography"
+    "music"
     "about-me"
     "credits"
     "footer";
@@ -59,6 +59,7 @@ body {
   padding: 10px;
   margin-left: 10%;
   margin-right: 10%;
+  /* grid-template-rows: none; */
     /* font-style: italic;
     font-weight: bold; */
   /* grid-template-columns: 1fr 4fr; */
@@ -175,7 +176,7 @@ nav li a:hover:not(.active) {
 }
 
 /* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
-@media (max-width: 600px) {
+/* @media (max-width: 600px) {
   .container {
     grid-template-areas:
       "header"
@@ -184,13 +185,28 @@ nav li a:hover:not(.active) {
       "credits"
       "footer";
   }
-}
+} */
 
 /* Discography Gallery */
 
 .music {
-  grid-area: discography;
-  /* background-color: rgb(255, 230, 246);    */
+  grid-area: music;
+  /* background-color: rgb(255, 230, 246);  */
+  /* padding-bottom: 10%; */
+}
+
+@media only screen and (max-width: 1429px){
+  .music {
+  padding-bottom: 10%;
+  /* background-color: #000; */
+  }
+}
+
+@media only screen and (max-width: 700px){
+  .music {
+  padding-bottom: 15%;
+  /* background-color: #828181; */
+  }
 }
 
 .music h1 {
@@ -200,7 +216,7 @@ nav li a:hover:not(.active) {
 .discography {
   /* padding: 0 0px; */
   align-content: left;
-  float: left;
+  /* float: left; */
   width: 100%;
   height: 100%;
   /* background-color: rgb(142, 24, 97); */
@@ -211,7 +227,7 @@ nav li a:hover:not(.active) {
 
 }
 
-@media only screen and (max-width: 700px) {
+/* @media only screen and (max-width: 700px) {
   .discography {
     width: 49.99999%;
     margin: 6px 0;
@@ -222,7 +238,7 @@ nav li a:hover:not(.active) {
   .discography {
     width: 100%;
   }
-}
+} */
 
 /* Discography Gallery Items */
 
@@ -236,6 +252,13 @@ div.gallery {
   position: relative;
 }
 
+/* Change size of images in gallery*/
+div.gallery a img {
+  width: 200px;
+  height: 200px;
+}
+
+/* Overlay Attributes */
 .overlay {
   position: absolute;
   top: 0;
@@ -265,13 +288,7 @@ div.gallery:hover .overlay {
   color: var(--accent-1);
   font-size: 30px;
   text-shadow: 1px 1px black;
-}
-
-/* Change size of images in gallery*/
-div.gallery a img {
-  width: 200px;
-  height: 200px;
-}
+} 
 
 /* Text Box */
 
