@@ -280,7 +280,7 @@ div.gallery a img {
   float: left;
   width: 100%;
   /* background-color: rgb(8, 109, 26); */
-  transform: translate(0, 30%);
+  /* transform: translate(0, 30%); */
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
