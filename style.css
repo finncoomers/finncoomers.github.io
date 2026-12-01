@@ -312,6 +312,12 @@ div.gallery:hover .overlay {
   text-decoration: none;
 }
 
+/* Images within text boxes */
+.text-box img {
+  width: 50%;
+  height: 50%;
+  float: right;
+}
 /* .clearfix:after {
   content: "";
   display: table;
