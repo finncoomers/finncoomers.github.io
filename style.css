@@ -39,7 +39,7 @@
 }
 
 body {
-  font-family: minecraftFont, Helvetica, sans-serif;
+  font-family: arial, Helvetica, sans-serif;
   background-image: url("img_1.png");
   background-position: 0 0;
   background-size: cover;
@@ -211,6 +211,7 @@ nav li a:hover:not(.active) {
 
 .music h1 {
   padding: 0 6px;
+    /* background-color: rgb(167, 94, 94); */
 }
 
 .discography {
@@ -288,6 +289,7 @@ div.gallery:hover .overlay {
   color: var(--accent-1);
   font-size: 30px;
   text-shadow: 1px 1px black;
+  font-family: minecraftFont, Helvetica, sans-serif;
 } 
 
 /* Text Box */
