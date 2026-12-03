@@ -18,18 +18,21 @@
   src: url(fonts/MinecraftRegular-Bmg3.otf);
   font-weight: normal;
 }
+
 /* Bold */
 @font-face {
   font-family: minecraftFont;
   src: url(fonts/MinecraftBold-nMK1.otf);
   font-weight: bold;
 }
+
 /* Italic */
 @font-face {
   font-family: minecraftFont;
   src: url(fonts/MinecraftItalic-R8Mo.otf);
   font-style: italic;
 }
+
 /* Bold + Italic */
 @font-face {
   font-family: minecraftFont;
@@ -60,7 +63,7 @@ body {
   margin-left: 10%;
   margin-right: 10%;
   /* grid-template-rows: none; */
-    /* font-style: italic;
+  /* font-style: italic;
     font-weight: bold; */
   /* grid-template-columns: 1fr 4fr; */
 }
@@ -78,13 +81,13 @@ body {
 .container header h1 {
   font-size: 2.5rem;
   color: var(--main-color);
-  text-shadow: 2px 2px black;
+  text-shadow: 3px 3px black;
 }
 
 .container header h2 {
   font-size: 2rem;
   color: var(--main-color);
-  text-shadow: 2px 2px black;
+  text-shadow: 3px 3px black;
 }
 
 /* Style the content */
@@ -98,7 +101,7 @@ body {
 article h1 {
   font-size: 2rem;
   color: var(--main-color);
-  text-shadow: 2px 2px black;
+  text-shadow: 3px 3px black;
   /* font-weight: normal; */
 }
 
@@ -195,23 +198,23 @@ nav li a:hover:not(.active) {
   /* padding-bottom: 10%; */
 }
 
-@media only screen and (max-width: 1429px){
+@media only screen and (max-width: 1429px) {
   .music {
-  padding-bottom: 10%;
-  /* background-color: #000; */
+    padding-bottom: 10%;
+    /* background-color: #000; */
   }
 }
 
-@media only screen and (max-width: 700px){
+@media only screen and (max-width: 700px) {
   .music {
-  padding-bottom: 15%;
-  /* background-color: #828181; */
+    padding-bottom: 15%;
+    /* background-color: #828181; */
   }
 }
 
 .music h1 {
   padding: 0 6px;
-    /* background-color: rgb(167, 94, 94); */
+  /* background-color: rgb(167, 94, 94); */
 }
 
 .discography {
@@ -290,7 +293,7 @@ div.gallery:hover .overlay {
   font-size: 30px;
   text-shadow: 1px 1px black;
   font-family: minecraftFont, Helvetica, sans-serif;
-} 
+}
 
 /* Text Box */
 
@@ -318,9 +321,21 @@ div.gallery:hover .overlay {
   height: 50%;
   float: right;
 }
+
 /* .clearfix:after {
   content: "";
   display: table;
   clear: both;
    
 } */
+
+/* Play Button */
+
+.play-button {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border: 2px solid #008CBA;
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+}
